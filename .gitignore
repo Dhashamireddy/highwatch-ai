@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Secrets
+.env
+service_account.json
+
+# Generated vector database
+data/*
+!data/.gitkeep
+
+# OS files
+.DS_Store
